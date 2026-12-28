@@ -43,5 +43,5 @@ if (-not $config) {
     $null = Read-Host "`nPress Enter to close"
     exit 1
 }
-Start-Menu $config $configPath (Join-Path $PSScriptRoot 'assets\mascot.txt')
+Start-Menu $config $configPath (Join-Path $PSScriptRoot 'assets')
 exit 0

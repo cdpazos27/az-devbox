@@ -43,11 +43,11 @@ function Wait-PowerState([string]$Target, $Config) {
     }
 }
 
-function Show-Status($Config) {
+function Show-Status($Config, [string]$Label = $Config.devBoxName) {
     $box = Get-DevBox $Config
     if (-not $box) { return $false }
     $color = switch ($box.powerState) { 'Running' { 'Green' } 'Hibernated' { 'Cyan' } default { 'Yellow' } }
-    Write-Host "$($Config.devBoxName)  " -NoNewline
+    Write-Host "$Label  " -NoNewline
     Write-Host $box.powerState -ForegroundColor $color
     $true
 }

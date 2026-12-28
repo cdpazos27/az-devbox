@@ -41,7 +41,7 @@ wait for input, so they are safe in shortcuts and scheduled tasks.
 | `userId` | `me` | Leave as `me` for your own box |
 | `pollSeconds` | 10 | Pause between status checks while waiting |
 | `pollTimeoutSeconds` | 300 | When to stop waiting |
-| `showMascot` | `true` | Set to `false` if the cat shows up as empty squares |
+| `showMascot` | `true` | Set to `false` if the title and cat show up as empty squares |
 
 ## Troubleshooting
 
