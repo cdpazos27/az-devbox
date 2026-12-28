@@ -1,0 +1,9 @@
+{
+  "devBoxName": "my-dev-box",
+  "devCenter": "my-dev-center",
+  "project": "my-project",
+  "userId": "me",
+  "pollSeconds": 10,
+  "pollTimeoutSeconds": 300,
+  "showMascot": true
+}
