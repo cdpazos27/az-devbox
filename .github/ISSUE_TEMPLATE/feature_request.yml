@@ -1,0 +1,21 @@
+name: Improvement
+description: Suggest a change
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Optional. What would change for the user?
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Building it
+      options:
+        - label: I am willing to build this if it is approved

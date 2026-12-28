@@ -2,9 +2,13 @@
 
 Resume, connect to and hibernate your Microsoft Dev Box from a small Windows menu.
 
+> **Beta.** This version has not been tried on many computers yet. Please
+> [report problems](https://github.com/cdpazos27/az-devbox/issues).
+
 ## Get started
 
-1. Download the whole folder (clone it, or use **Code > Download ZIP** and extract it).
+1. Download **Source code (zip)** from the [releases page](https://github.com/cdpazos27/az-devbox/releases)
+   and extract the whole folder.
 2. Double-click `devbox.cmd`.
 3. Follow the prompts.
 
@@ -64,3 +68,13 @@ Windows and never contact Azure:
 Import-Module Pester -MaximumVersion 3.99
 Invoke-Pester tests
 ```
+
+## Contributing and support
+
+This is a spare-time project with no planned features. [MAINTENANCE.md](MAINTENANCE.md)
+explains what to expect, and [CONTRIBUTING.md](CONTRIBUTING.md) how to propose a change.
+Report security problems as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE)
